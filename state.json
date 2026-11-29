@@ -1245,7 +1245,15 @@
       "finished_at": "2026-11-29T12:25:44.220Z"
     }
   ],
-  "in_flight": [],
+  "in_flight": [
+    {
+      "issue": 75,
+      "run_id": "46266924701",
+      "task_class": "standard",
+      "started_at": "2026-11-29T13:20:28.938Z",
+      "deadline_at": "2026-11-29T14:50:28.938Z"
+    }
+  ],
   "limit": {
     "hit_at": "2026-11-28T17:20:59.281Z",
     "resets_at": "2026-11-28T22:20:59.281Z",
