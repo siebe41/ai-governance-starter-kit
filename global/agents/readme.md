@@ -1,6 +1,6 @@
 # 🤖 Multi-Agent Definitions
 
-This folder contains YAML definitions establishing specialized agent roles across four workflow patterns, plus two standalone specialists. See "Which Pattern Should I Use?" below before picking one — several of these overlap in purpose and the right choice depends on how the work actually partitions.
+This folder contains YAML definitions establishing specialized agent roles across four workflow patterns, plus four standalone specialists. See "Which Pattern Should I Use?" below before picking one — several of these overlap in purpose and the right choice depends on how the work actually partitions.
 
 ---
 
@@ -31,6 +31,8 @@ Bundled with `global/skills/ai-team-orchestration/`, which defines the default P
 ### Standalone specialists — usable inside any pattern above
 * **`plan.yml`**: Strategic planning and architecture assistant — understands the codebase and clarifies requirements before proposing an implementation strategy. Think first, code later.
 * **`se-technical-writer.yml`**: Documentation, technical blogs, tutorials, ADRs, and user guides, with a template per content type.
+* **`designagent.yml`** (DesignAccessibilityEvaluator): UI/UX and accessibility evaluator — audits app concepts against WCAG 2.2 and provides React Native structural mockups.
+* **`search-ai-optimization-expert.agent.md`**: Expert guidance for modern search optimization — SEO, Answer Engine Optimization (AEO), and Generative Engine Optimization (GEO) with AI-ready content strategies. Copilot-native `.agent.md` format.
 
 ---
 
@@ -109,7 +111,7 @@ Both are single-shot custom agents like Coordinator/Validator/Researcher — inv
 Agents here are written in one of two forms, and aigov converts both for each tool:
 
 * **`.yml`** with `agent.name`, `agent.description`, and an `agent.system_prompt: |` block. This is the kit's neutral format. `allowed_skills` is informational and not deployed.
-* **`.agent.md`**, GitHub Copilot's native format (frontmatter + Markdown body). Copied as-is for Copilot, and converted for Claude Code.
+* **`.agent.md`**, GitHub Copilot's native format (frontmatter + Markdown body). Copied as-is for Copilot, and converted for Claude Code. `search-ai-optimization-expert.agent.md` is currently the only agent in this form.
 
 aigov refuses to deploy an agent file it can't read cleanly (for example, a `.yml` without `system_prompt`), rather than guessing.
 
