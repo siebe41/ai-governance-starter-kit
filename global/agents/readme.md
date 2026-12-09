@@ -1,6 +1,6 @@
 # 🤖 Multi-Agent Definitions
 
-This folder contains YAML definitions establishing specialized agent roles across four workflow patterns, plus two standalone specialists. See "Which Pattern Should I Use?" below before picking one — several of these overlap in purpose and the right choice depends on how the work actually partitions.
+This folder contains YAML definitions establishing specialized agent roles across four workflow patterns, plus four standalone specialists. See "Which Pattern Should I Use?" below before picking one — several of these overlap in purpose and the right choice depends on how the work actually partitions.
 
 ---
 
@@ -31,6 +31,8 @@ Bundled with `global/skills/ai-team-orchestration/`, which defines the default P
 ### Standalone specialists — usable inside any pattern above
 * **`plan.yml`**: Strategic planning and architecture assistant — understands the codebase and clarifies requirements before proposing an implementation strategy. Think first, code later.
 * **`se-technical-writer.yml`**: Documentation, technical blogs, tutorials, ADRs, and user guides, with a template per content type.
+* **`designagent.yml`** (DesignAccessibilityEvaluator): An expert UI/UX and Accessibility evaluator that audits app concepts and provides React Native structural mockups.
+* **`search-ai-optimization-expert.agent.md`**: Expert guidance for modern search optimization: SEO, Answer Engine Optimization (AEO), and Generative Engine Optimization (GEO) with AI-ready content strategies. Copilot-native `.agent.md` format, copied as-is for Copilot.
 
 ---
 
