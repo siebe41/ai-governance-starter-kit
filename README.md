@@ -212,7 +212,7 @@ is the one enabled here, which is fitting — a repo that is mostly documentatio
 about its own assets is exactly where a claim and the file it describes drift
 apart quietly.
 
-It runs with `dry_run: true`, `wip_limit: 1` and `reserve_fraction: 0.5` on a
+It runs live (`dry_run: false`, so the conductor claims issues and dispatches workers that open PRs), with `wip_limit: 1` and `reserve_fraction: 0.5` on a
 self-hosted runner. The budget is deliberately below what a single repo would
 take, because the governor accounts **per repo**: two repos each reserving half
 still leaves the pair able to spend more than either number suggests.
