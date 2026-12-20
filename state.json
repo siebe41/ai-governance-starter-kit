@@ -3998,10 +3998,10 @@
   "in_flight": [
     {
       "issue": 348,
-      "run_id": "50612607707",
+      "run_id": "50624494816",
       "task_class": "standard",
-      "started_at": "2026-12-20T10:20:02.005Z",
-      "deadline_at": "2026-12-20T11:50:02.005Z"
+      "started_at": "2026-12-20T12:22:02.362Z",
+      "deadline_at": "2026-12-20T13:52:02.362Z"
     }
   ],
   "limit": {
