@@ -3,50 +3,6 @@
   "runs": [
     {
       "issue": 15,
-      "run_id": "44894008322",
-      "task_class": "standard",
-      "outcome": "landed",
-      "turns": 4,
-      "turns_estimated": false,
-      "cost_usd": 0.07167470000000001,
-      "started_at": "2026-11-21T10:22:02.439Z",
-      "finished_at": "2026-11-21T10:22:35.152Z"
-    },
-    {
-      "issue": 15,
-      "run_id": "44894067233",
-      "task_class": "standard",
-      "outcome": "landed",
-      "turns": 4,
-      "turns_estimated": false,
-      "cost_usd": 0.0629306,
-      "started_at": "2026-11-21T10:22:46.236Z",
-      "finished_at": "2026-11-21T10:23:17.374Z"
-    },
-    {
-      "issue": 15,
-      "run_id": "44898616305",
-      "task_class": "standard",
-      "outcome": "landed",
-      "turns": 4,
-      "turns_estimated": false,
-      "cost_usd": 0.0625506,
-      "started_at": "2026-11-21T11:20:12.166Z",
-      "finished_at": "2026-11-21T11:20:42.551Z"
-    },
-    {
-      "issue": 15,
-      "run_id": "44903696935",
-      "task_class": "standard",
-      "outcome": "landed",
-      "turns": 6,
-      "turns_estimated": false,
-      "cost_usd": 0.0851487,
-      "started_at": "2026-11-21T12:23:51.713Z",
-      "finished_at": "2026-11-21T12:24:26.006Z"
-    },
-    {
-      "issue": 15,
       "run_id": "44908387037",
       "task_class": "standard",
       "outcome": "landed",
@@ -4037,17 +3993,20 @@
       "cost_usd": 0.0371804,
       "started_at": "2026-12-21T07:23:10.263Z",
       "finished_at": "2026-12-21T07:23:34.568Z"
-    }
-  ],
-  "in_flight": [
+    },
     {
       "issue": 348,
-      "run_id": "50800161466",
+      "run_id": "50800192872",
       "task_class": "standard",
+      "outcome": "landed",
+      "turns": 4,
+      "turns_estimated": false,
+      "cost_usd": 0.051067100000000004,
       "started_at": "2026-12-21T12:25:29.751Z",
-      "deadline_at": "2026-12-21T13:55:29.751Z"
+      "finished_at": "2026-12-21T12:26:02.308Z"
     }
   ],
+  "in_flight": [],
   "limit": {
     "hit_at": "2026-12-21T07:23:34.568Z",
     "resets_at": "2026-12-21T12:23:34.568Z",
