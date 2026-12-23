@@ -3,17 +3,6 @@
   "runs": [
     {
       "issue": 15,
-      "run_id": "45105879280",
-      "task_class": "standard",
-      "outcome": "landed",
-      "turns": 5,
-      "turns_estimated": false,
-      "cost_usd": 0.06787750000000001,
-      "started_at": "2026-11-23T03:25:15.896Z",
-      "finished_at": "2026-11-23T03:25:50.841Z"
-    },
-    {
-      "issue": 15,
       "run_id": "45138729340",
       "task_class": "standard",
       "outcome": "landed",
@@ -4103,17 +4092,20 @@
       "cost_usd": 0.044314000000000006,
       "started_at": "2026-12-23T03:22:21.530Z",
       "finished_at": "2026-12-23T03:22:49.927Z"
-    }
-  ],
-  "in_flight": [
+    },
     {
       "issue": 348,
-      "run_id": "51246245881",
+      "run_id": "51246283147",
       "task_class": "standard",
+      "outcome": "landed",
+      "turns": 3,
+      "turns_estimated": false,
+      "cost_usd": 0.0441641,
       "started_at": "2026-12-23T04:22:14.448Z",
-      "deadline_at": "2026-12-23T05:52:14.448Z"
+      "finished_at": "2026-12-23T04:23:00.921Z"
     }
   ],
+  "in_flight": [],
   "limit": {
     "hit_at": "2026-12-21T07:23:34.568Z",
     "resets_at": "2026-12-21T12:23:34.568Z",
