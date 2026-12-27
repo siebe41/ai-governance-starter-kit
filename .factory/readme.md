@@ -1,6 +1,6 @@
 # 🏭 Factory Engine
 
-The dependency-free Node engine behind the three `factory-*` workflows in
+The dependency-free Node engine behind the five `factory-*` workflows in
 [`global/workflows/`](https://github.com/siebe41/ai-governance-starter-kit/blob/main/global/workflows/readme.md).
 The sync tool deploys this whole folder to a target repo's `.factory/` whenever
 any of those workflows ships.
@@ -58,7 +58,7 @@ than a limit the overnight queue already spent.
 
 ## Verifying a change
 
-Both scripts carry their own assertions and need no repo, branch, or network:
+Each script carries their own assertions and need no repo, branch, or network:
 
 ```bash
 node .factory/scripts/governor.mjs  --self-test   # admission policy
