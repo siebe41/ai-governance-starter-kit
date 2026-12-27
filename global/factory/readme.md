@@ -58,7 +58,7 @@ than a limit the overnight queue already spent.
 
 ## Verifying a change
 
-Each script carry their own assertions and need no repo, branch, or network:
+Each script carries their own assertions and need no repo, branch, or network:
 
 ```bash
 node .factory/scripts/governor.mjs  --self-test   # admission policy
