@@ -4939,17 +4939,20 @@
       "cost_usd": 0.0458954,
       "started_at": "2026-12-26T23:20:14.389Z",
       "finished_at": "2026-12-26T23:20:39.792Z"
-    }
-  ],
-  "in_flight": [
+    },
     {
       "issue": 348,
-      "run_id": "52032716207",
+      "run_id": "52032736716",
       "task_class": "standard",
+      "outcome": "landed",
+      "turns": 4,
+      "turns_estimated": false,
+      "cost_usd": 0.048688800000000004,
       "started_at": "2026-12-27T00:39:04.233Z",
-      "deadline_at": "2026-12-27T02:09:04.234Z"
+      "finished_at": "2026-12-27T00:39:30.702Z"
     }
   ],
+  "in_flight": [],
   "limit": {
     "hit_at": "2026-12-24T09:21:02.252Z",
     "resets_at": "2026-12-24T14:21:02.252Z",
