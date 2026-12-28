@@ -4910,11 +4910,11 @@
   ],
   "in_flight": [
     {
-      "issue": 348,
-      "run_id": "52377835505",
+      "issue": 480,
+      "run_id": "52397818405",
       "task_class": "standard",
-      "started_at": "2026-12-28T20:20:36.171Z",
-      "deadline_at": "2026-12-28T21:50:36.171Z"
+      "started_at": "2026-12-28T22:19:54.760Z",
+      "deadline_at": "2026-12-28T23:49:54.760Z"
     }
   ],
   "limit": {
