@@ -3,61 +3,6 @@
   "runs": [
     {
       "issue": 75,
-      "run_id": "46125535086",
-      "task_class": "standard",
-      "outcome": "landed",
-      "turns": 5,
-      "turns_estimated": false,
-      "cost_usd": 0.0492311,
-      "started_at": "2026-11-28T08:22:44.603Z",
-      "finished_at": "2026-11-28T08:23:10.839Z"
-    },
-    {
-      "issue": 75,
-      "run_id": "46130029760",
-      "task_class": "standard",
-      "outcome": "landed",
-      "turns": 5,
-      "turns_estimated": false,
-      "cost_usd": 0.043557,
-      "started_at": "2026-11-28T09:20:41.992Z",
-      "finished_at": "2026-11-28T09:21:10.613Z"
-    },
-    {
-      "issue": 75,
-      "run_id": "46134702843",
-      "task_class": "standard",
-      "outcome": "landed",
-      "turns": 5,
-      "turns_estimated": false,
-      "cost_usd": 0.0444183,
-      "started_at": "2026-11-28T10:20:17.513Z",
-      "finished_at": "2026-11-28T10:20:44.207Z"
-    },
-    {
-      "issue": 75,
-      "run_id": "46139426518",
-      "task_class": "standard",
-      "outcome": "landed",
-      "turns": 5,
-      "turns_estimated": false,
-      "cost_usd": 0.0513109,
-      "started_at": "2026-11-28T11:20:31.583Z",
-      "finished_at": "2026-11-28T11:20:58.637Z"
-    },
-    {
-      "issue": 75,
-      "run_id": "46144534390",
-      "task_class": "standard",
-      "outcome": "landed",
-      "turns": 4,
-      "turns_estimated": false,
-      "cost_usd": 0.049226900000000004,
-      "started_at": "2026-11-28T12:24:51.277Z",
-      "finished_at": "2026-11-28T12:25:18.653Z"
-    },
-    {
-      "issue": 75,
       "run_id": "46149116368",
       "task_class": "standard",
       "outcome": "landed",
@@ -4928,17 +4873,20 @@
       "cost_usd": 0.0376484,
       "started_at": "2026-12-28T07:23:40.267Z",
       "finished_at": "2026-12-28T07:24:05.272Z"
-    }
-  ],
-  "in_flight": [
+    },
     {
       "issue": 348,
-      "run_id": "52294644069",
+      "run_id": "52294672391",
       "task_class": "standard",
+      "outcome": "landed",
+      "turns": 4,
+      "turns_estimated": false,
+      "cost_usd": 0.048597100000000004,
       "started_at": "2026-12-28T12:26:18.408Z",
-      "deadline_at": "2026-12-28T13:56:18.408Z"
+      "finished_at": "2026-12-28T12:26:46.704Z"
     }
   ],
+  "in_flight": [],
   "limit": {
     "hit_at": "2026-12-28T07:24:05.272Z",
     "resets_at": "2026-12-28T12:24:05.272Z",
