@@ -8,7 +8,7 @@ It is assembled from parts this kit already ships:
 
 | Part | Where |
 | :--- | :--- |
-| Three workflows | [`global/workflows/`](../global/workflows/readme.md) → `.github/workflows/` |
+| Five workflows | [`global/workflows/`](../global/workflows/readme.md) → `.github/workflows/` |
 | The engine | [`global/factory/`](../global/factory/readme.md) → `.factory/` |
 | Standing rules | `global/instructions/05-autonomous-factory.md` → `CLAUDE.md` |
 | Run procedures | `global/skills/factory-task/`, `factory-audit/` → `.claude/skills/` |
